@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚡ SYSTEM OVERVIEW // KHOFIYAL
+# ⚡ SYSTEM OVERVIEW // KHOFIYAL FATAH
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00FF66&center=true&vCenter=true&width=500&lines=Full-Stack+Developer;System+Architect" alt="Typing SVG" />
@@ -10,7 +10,7 @@
   <a href="https://github.com/Khofiyal">
     <img src="https://img.shields.io/badge/STATUS-ONLINE-00ff66?style=for-the-badge&logo=icloud&logoColor=00ff66" alt="Status" />
   </a>
-  <a href="https://linkedin.com/in/khofiyal">
+  <a href="https://linkedin.com/in/khofiyalfatahdarojat">
     <img src="https://img.shields.io/badge/SECURITY-SECURE-00f0ff?style=for-the-badge&logo=letsencrypt&logoColor=00f0ff" alt="Security" />
   </a>
   <a href="https://github.com/Khofiyal">
@@ -26,11 +26,11 @@
 
 ```json
 {
-  "operator": "Khofiyal",
+  "operator": "Khofiyal Fatah",
   "archetype": "Full Stack Developer & System Builder",
   "location": "Indonesia",
   "core_focus": ["Web Architecture", "API Integration", "Automated Workflows", "Cyber Security"],
-  "editor": "VS Code / Neovim",
+  "editor": "VS Code",
   "os": "Windows 11 / Linux",
   "terminal": "PowerShell / Zsh"
 }
